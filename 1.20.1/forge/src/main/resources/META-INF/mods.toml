@@ -1,0 +1,27 @@
+modLoader = "javafml"
+loaderVersion = "${loader_version_range}"
+license = "MIT"
+issueTrackerURL = "https://github.com/korovagg/WorldPlayTimeReborn/issues"
+
+[[mods]]
+modId = "worldplaytimereborn"
+version = "${mod_version}"
+logoFile = "icon.png"
+displayName = "World Play Time Reborn"
+authors = "KoroWin, Khajiitos"
+displayURL = "https://modrinth.com/mod/world-play-time-reborn"
+description = '''Displays the world's play time and world size in the world selection menu.'''
+
+[[dependencies.worldplaytimereborn]]
+modId = "forge"
+mandatory = true
+versionRange = "${forge_version_range}"
+ordering = "NONE"
+side = "CLIENT"
+
+[[dependencies.worldplaytimereborn]]
+modId = "minecraft"
+mandatory = true
+versionRange = "${minecraft_version_range}"
+ordering = "NONE"
+side = "CLIENT"
